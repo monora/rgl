@@ -24,6 +24,13 @@ module RGL
       super(edgelist_class, *other_graphs)
     end
 
+    # Copy internal vertices_dict and the graph of the in-edges
+    #
+    def initialize_copy(orig)
+      super
+      @reverse = @reverse.dup
+    end
+
     # @see MutableGraph#add_vertex.
     def add_vertex(v)
       super(v)
