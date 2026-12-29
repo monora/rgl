@@ -43,6 +43,21 @@ class TestBidirectionalAdjacencyGraph < Test::Unit::TestCase
     assert_empty(@eg.edges)
   end
 
+  def test_dup_does_not_share_in_edges
+    copy = @dg.dup
+    copy.remove_edge(1, 2)
+    copy.add_edge(4, 2)
+
+    assert_equal([1, 3], @dg.in_neighbors(2).sort)
+    assert_equal([3, 4], copy.in_neighbors(2).sort)
+  end
+
+  def test_cycles_keeps_in_edges
+    @dg.cycles
+
+    assert_equal([1, 3], @dg.in_neighbors(2).sort)
+  end
+
   def test_add
     @eg.add_edge(1, 2)
     assert(!@eg.empty?)
