@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "release-type": "ruby",
+      "package-name": "rgl",
+      "version-file": "lib/rgl/version.rb",
+      "bump-minor-pre-major": true,
+      "include-component-in-tag": false
+    }
+  }
+}
