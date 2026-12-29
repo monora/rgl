@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.8](https://github.com/monora/rgl/compare/v0.6.7...v0.6.8) (2026-12-29)
+
+
+### Bug Fixes
+
+* copy the in-edges in BidirectionalAdjacencyGraph#dup ([#168](https://github.com/monora/rgl/issues/168)) ([b66b9e4](https://github.com/monora/rgl/commit/b66b9e43c867d5cf906d561b0774302af57c203b))
+
 ## [0.6.7](https://github.com/monora/rgl/compare/v0.6.6...v0.6.7) (2026-05-10)
 
 
