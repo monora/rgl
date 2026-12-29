@@ -78,10 +78,12 @@ Format:
 Closes #<nummer>
 ```
 
-Typen: `feat`, `fix`, `doc`, `refactor`, `chore`
+Typen: `feat`, `fix`, `docs`, `refactor`, `chore`
 
 ```bash
-printf '%s\n' "COMMIT_MESSAGE" > "$TMPDIR/claude/commit-msg.txt"
+~/.claude/bin/copy-to-clipboard.py << 'EOF'
+COMMIT_MESSAGE
+EOF
 ```
 
 Hinweis ausgeben: „Bitte in Magit committen, dann `/fix-issue pr` aufrufen."
