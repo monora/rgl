@@ -11,11 +11,7 @@ jobs:
     steps:
       - uses: GoogleCloudPlatform/release-please-action@v5
         id: release
-        with:
-          release-type: ruby
-          package-name: rgl
-          bump-minor-pre-major: true
-          version-file: "lib/rgl/version.rb"
+        # configured in release-please-config.json and .release-please-manifest.json
 
       - uses: actions/checkout@v7
         if: ${{ steps.release.outputs.release_created }}
