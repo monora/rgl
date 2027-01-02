@@ -2,9 +2,11 @@
 name: Publish Documentation
 
 on:
-  push:
-    tags:
-      - 'v*'
+  # Tags created by release-please do not trigger workflows, so run after the gem has been published
+  workflow_run:
+    workflows: ["Push to rubygems.org"]
+    types: [completed]
+    branches: [master]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -22,6 +24,7 @@ concurrency:
 
 jobs:
   doc:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
