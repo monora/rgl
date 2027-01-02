@@ -1,10 +1,10 @@
 ---
 name: Build + Test
 on:
+  pull_request: # includes pull requests from forks
   push:
     branches:
-      - "**" # matches every branch
-      - "!master" # excludes master
+      - master
 
 jobs:
   test:
