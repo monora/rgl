@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.9](https://github.com/monora/rgl/compare/v0.6.8...v0.6.9) (2027-01-02)
+
+
+### Bug Fixes
+
+* keep array vertices in prim_minimum_spanning_tree ([#171](https://github.com/monora/rgl/issues/171)) ([d005c19](https://github.com/monora/rgl/commit/d005c19dcdad0e06f7265412a8e19deac4660127))
+
 ## [0.6.8](https://github.com/monora/rgl/compare/v0.6.7...v0.6.8) (2026-12-29)
 
 
