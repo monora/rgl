@@ -31,7 +31,7 @@ module RGL
     #
     def minimum_spanning_tree(start_vertex = nil)
       @dijkstra.find_shortest_paths(start_vertex || @graph.vertices.first)
-      AdjacencyGraph[*@visitor.parents_map.to_a.flatten]
+      AdjacencyGraph[*@visitor.parents_map.to_a.flatten(1)]
     end
 
   end # class PrimAlgorithm

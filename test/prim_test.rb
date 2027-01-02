@@ -81,6 +81,18 @@ class TestPrim < Test::Unit::TestCase
     assert_equal([[1, 3], [2, 3], [2, 4]], minimum_spanning_tree_edges)
   end
 
+  def test_array_vertices
+    @graph = AdjacencyGraph[[0, 0],[0, 1], [0, 1],[1, 1], [0, 0],[1, 1]]
+
+    weights = {
+        [[0, 0], [0, 1]] => 1,
+        [[0, 1], [1, 1]] => 2,
+        [[0, 0], [1, 1]] => 5
+    }
+
+    assert_equal([[[0, 0], [0, 1]], [[0, 1], [1, 1]]], minimum_spanning_tree_edges(weights))
+  end
+
   private
 
   def minimum_spanning_tree_edges(edge_weights = @edge_weights, start_vertex = nil)
